@@ -1,0 +1,6 @@
+src/
+build.py
+verify_pack.py
+syntaxcheck.luau
+dist/hub.public.luau
+__pycache__/
